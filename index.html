@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Orion - Can You Spare Just $1?</title>
+
+    <meta
+      name="description"
+      content="Join the Orion $1 Challenge, a public social experiment exploring what can happen when people contribute one dollar voluntarily."
+    />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Orion" />
+    <meta property="og:title" content="Orion - Can You Spare Just $1?" />
+    <meta
+      property="og:description"
+      content="Join the Orion $1 Challenge, a public social experiment exploring what can happen when people contribute one dollar voluntarily."
+    />
+    <meta property="og:image" content="images/orion-logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Orion - Can You Spare Just $1?" />
+    <meta
+      name="twitter:description"
+      content="Join the Orion $1 Challenge, a public social experiment exploring what can happen when people contribute one dollar voluntarily."
+    />
+    <meta name="twitter:image" content="images/orion-logo.png" />
+    <meta name="theme-color" content="#100d29" />
+
+    <!-- External CSS -->
+    <link
+      rel="preload"
+      as="image"
+      href="images/hero-bg.webp"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER / NAVBAR ================= -->
+
+    <header class="header">
+      <div class="logo">
+        <a href="index.html">
+          <img src="images/orion-logo.webp" alt="Orion Logo" />
+          <span>Orion</span>
+        </a>
+      </div>
+
+      <nav class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About the Challenge</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="privacy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms & Conditions</a></li>
+        </ul>
+      </nav>
+
+      <!-- Mobile Menu Button -->
+      <button
+        class="menu-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main>
+      <!-- ================= HERO SECTION ================= -->
+
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <h1>
+            CAN YOU SPARE JUST
+            <span>$1?</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            One dollar from you, one big step towards my dream.
+          </p>
+
+          <div class="hero-features">
+            <div class="feature">
+              <span>🚀</span>
+              <p>Join the challenge</p>
+            </div>
+
+            <div class="feature">
+              <span>♥</span>
+              <p>Support my dream</p>
+            </div>
+
+            <div class="feature">
+              <span>🍃</span>
+              <p>Be the part of the journey</p>
+            </div>
+          </div>
+
+          <!-- Main Support Button -->
+
+          <a
+            href="https://ko-fi.com/orion_x_orion"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="support-button"
+          >
+            <span>♡</span>
+            SUPPORT WITH $1
+          </a>
+
+          <!-- Social Media Updates -->
+
+          <div class="social-updates">
+            <span>Updates on</span>
+
+            <a
+              href="https://www.youtube.com/@Orion_x_Orion"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="youtube-button"
+            >
+              ▶ YouTube
+            </a>
+
+            <a
+              href="https://x.com/1ORION_x_ORION"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="x-button"
+            >
+              𝕏
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SUPPORT PAYMENT SECTION ================= -->
+
+      <section class="support-section" id="support">
+        <h2>Be Part of the Challenge ❤️</h2>
+
+        <p>
+          Your $1 contribution can help this challenge move one step forward.
+        </p>
+
+        <!-- Add authorised payment link later -->
+
+        <a
+          href="https://ko-fi.com/orion_x_orion"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="support-button"
+        >
+          Support with $1 ↗
+        </a>
+      </section>
+
+      <!-- ================= LIVE PROGRESS SECTION ================= -->
+
+      <!-- ORION PROGRESS TRACKER -->
+
+      <section class="progress-section" id="progress">
+        <div class="progress-card">
+          <span class="progress-label">THE FIRST MILESTONE</span>
+
+          <h2>Our First Goal: $10</h2>
+
+          <p class="progress-description">
+            Every dollar brings us one step closer.
+          </p>
+
+          <div class="progress-amount">
+            <span id="current-amount">$0</span>
+            <span id="target-amount">of $10</span>
+          </div>
+
+          <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+
+          <div class="progress-details">
+            <span id="progress-percent">0% completed</span>
+            <span id="supporter-count">0 supporters</span>
+          </div>
+
+          <p class="progress-update">
+            Last updated: <span id="last-updated">Not yet updated</span>
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= WALL OF SUPPORTERS ================= -->
+
+      <section class="supporters-section">
+        <div class="section-heading">
+          <img
+            src="images/supporters-logo.webp"
+            alt="Wall of Supporters"
+            class="supporters-logo"
+            loading="lazy"
+            decoding="async"
+            width="2172"
+            height="724"
+          />
+          <h2>Wall of Supporters</h2>
+        </div>
+
+        <!-- Example supporter cards.
+                     Replace with real supporters after permission. -->
+
+        <div class="supporters-list">
+          <div class="empty-supporters">
+            <div class="empty-icon">♡</div>
+
+            <h3>Be the First Supporter!</h3>
+
+            <p>
+              Your name could be the first to appear on our Wall of Supporters.
+            </p>
+
+            <a
+              href="https://ko-fi.com/orion_x_orion"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="join-button"
+            >
+              Join the Challenge
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= THANK YOU SECTION ================= -->
+
+      <section class="thank-you-section">
+        <div class="heart-decoration">♡</div>
+
+        <div class="thank-you-content">
+          <h2>
+            Thank You!
+            <span>❤️</span>
+          </h2>
+
+          <p>
+            Your $1 support means a lot to me. It helps me stay motivated and
+            keeps this challenge going. Thank you for being a part of my
+            journey!
+          </p>
+        </div>
+
+        <div class="heart-decoration">♡</div>
+      </section>
+
+      <!-- ================= FAQ SECTION ================= -->
+
+      <section class="faq-section">
+        <div class="section-heading">
+          <span class="section-icon">?</span>
+          <h2>FAQ</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>What is this $1 challenge?</summary>
+
+            <p>
+              This is a challenge where people can contribute just $1 to support
+              the journey. More details about the challenge will be available on
+              the About page.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Where will the money go?</summary>
+
+            <p>
+              The collected money will be used for the purpose explained in the
+              About the Challenge section.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>How can I support?</summary>
+
+            <p>
+              Click the Support With $1 button and follow the instructions on
+              the authorised payment page.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is contributing $1 compulsory?</summary>
+
+            <p>No. Supporting the challenge is completely voluntary.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+      <div class="footer-logo">
+        <a href="index.html">
+          <img src="images/orion-logo.webp" alt="Orion Logo" />
+          <span>Orion</span>
+        </a>
+      </div>
+
+      <p>One dollar from you, one big step towards my dream.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+
+      <p class="copyright">© 2026 Orion. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
